@@ -10,7 +10,7 @@ const ENV = {
   EMAIL: "atiheras@hotmail.com",
   TELEFONO: "+593 98 998 6721",
 
-  INTRO: "Más de tres años construyendo software de extremo a extremo: del frontend con Angular al backend con NestJS, microservicios, Apache Kafka y automatización de procesos con n8n y agentes de IA.",
+  INTRO: "Más de tres años construyendo software de extremo a extremo: del frontend con Angular al backend con NestJS, microservicios,microfrontend, Apache Kafka y automatización de procesos con n8n y agentes de IA.",
 
   PERFIL: "Ingeniero de Software de 24 años, desarrollador full stack. Inicié mi carrera especializándome en frontend con Angular, construyendo componentes reutilizables y parametrizables para sistemas ERP, y evolucioné hacia el backend con NestJS, arquitectura hexagonal y de microservicios, mensajería con Apache Kafka y automatización inteligente con n8n. Actualmente curso la Maestría en Ingeniería de Software con mención en Sistemas Inteligentes e Intensivos de Datos, con especial interés en la automatización del ciclo de vida del software (CI/CD). Me caracteriza una sólida ética de trabajo, capacidad de adaptación y pasión por resolver problemas complejos.",
 
